@@ -1,4 +1,4 @@
-# Task C.2 – Data Processing 1
+![alt](url)# Task C.2 – Data Processing 1
 ## 📌 Introduction
 
 The initial v0.1 code required manually selecting training and test date ranges, used only the Close feature, and applied scaling incorrectly (leading to ISSUE #2).
@@ -51,20 +51,6 @@ Ratio → keeps chronological order.
 Date → split exactly at user-defined cutoff.
 
 Random → tests robustness, not time-series safe.
-
-## 📸 Evidence & Screenshots
-
-Figure 1: Sample of processed training data (first 10 rows).
-
-Figure 2: Overview of raw vs scaled data, and multiple features.
-
-Figure 3: Comparison of splitting methods (ratio vs date).
-
-Figure 4: Scaling comparison for Close and Volume.
-
-Figure 5: Requirements checklist (✓ for a–e).
-
-(Insert images here – drag & drop PNGs or link from /reports/images/ folder.)
 
 ## ✅ Conclusion
 
